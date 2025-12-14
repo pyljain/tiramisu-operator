@@ -1,0 +1,12 @@
+apiVersion: arc.tiramisu.citi.com/v1alpha1
+kind: TiramisuConfig
+metadata:
+  labels:
+    app.kubernetes.io/name: tiramisu-operator
+    app.kubernetes.io/managed-by: kustomize
+  name: feedback-processor-tc
+  namespace: feedback-analyzer
+spec:
+  allowedDomains:
+  - google.com
+  - api.anthropic.com

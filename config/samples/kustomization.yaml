@@ -1,0 +1,4 @@
+## Append samples of your project ##
+resources:
+- arc_v1alpha1_tiramisuconfig.yaml
+# +kubebuilder:scaffold:manifestskustomizesamples

@@ -1,0 +1,4 @@
+google.com
+platform.openai.com
+platform.claude.com
+api.stripe.com
